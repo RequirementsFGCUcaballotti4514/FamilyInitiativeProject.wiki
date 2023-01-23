@@ -1,1 +1,3 @@
-Welcome to the FamilyInitiativeProject wiki!
+# Welcome to the FamilyInitiativeProject wiki!
+
+This is a place holder page
