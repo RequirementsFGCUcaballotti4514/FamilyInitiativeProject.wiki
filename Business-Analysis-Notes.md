@@ -1,10 +1,12 @@
-[Business Analysis Document]((https://github.com/RequirementsFGCUcaballotti4514/FamilyInitiativeProject/wiki)) for Family Initiative
-# Business Requirements Specification (BRS)
-(https://github.com/RequirementsFGCUcaballotti4514/FamilyInitiativeProject/wiki) 
-BRS is a document that contains a complete scope of a project.
+[Business Analysis Document](https://github.com/RequirementsFGCUcaballotti4514/FamilyInitiativeProject/wiki) for Family Initiative
+# Business Requirements Specification (BRS) 
+the BRS is a document that describes the goals, objectives, and requisites of a business system or project. The BRS outlines the expected outcomes, constraints, and postulations of the project, and provides a clear understanding of the project's vision. It is typically utilized as a reference by project managers, developers, and stakeholders to guide the development of the system or project and is a crucial first step to the success of a software project.
 
 # Reading Notes
+Below are notes that I took from readings that were critical in developing an understanding and processing of my BRS.
 ## Business or Mission Analysis
+[SEBOKwiki - Business or Mission Analysis](https://sebokwiki.org/wiki/Business_or_Mission_Analysis) <br> 
+The Mission Analysis (MA) needs to understand the mission problem or opportunity, analyze the solution space, and initiate the life cycle of potential solutions. MA starts with the organization's strategic goals and objectives, including the mission, and results in Business or Mission Needs and Requirements. MA may include mathematical analysis, modeling, simulation, and other analytical tools to determine the best solution that meets the stakeholder's needs. ConOps refers to the leadership's intended way of operating the organization, while OpsCon refers to the user-oriented document that describes the system characteristics from the user's viewpoint. The notions of mission analysis, ConOps, and OpsCon are based on fundamental concepts such as operational mode, scenario, and enterprise-level ConOps and system-level operational concepts. Mission Analysis is a part of enterprise strategy development, which periodically re-evaluates the strategy with respect to the mission, vision, and positioning. The MA is used to support the enterprise in fully understanding and defining its future capabilities and solutions.
 ## 29148-2018
 ## The Business Analysis Process
 ## "Software Requirements" Weigers book
