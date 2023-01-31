@@ -14,7 +14,13 @@ The Mission Analysis (MA) needs to understand the mission problem or opportunity
 ## Research Information Literacy
 ## "Software Requirements" Weiger's book - Ch. 4
 ## "Software Requirements" Weiger's book - Ch. 5
+1. Questions from an Analyst
+   1. What is the motivation for the system?
+   2. How much improvement would you like to see from implementation?
+   3. why are you not able to make that improvement right now/ what is holding the system back?
+   4. what else should I know?
+
 
 # My Business Analysis
-Preparation I did to create FI BRS
+Preparation I performed to create FI BRS
 1. I looked at the About Us page on [Family initiative website](https://www.fi-florida.org/about/) to identify their mission statement 
