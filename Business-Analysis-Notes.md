@@ -19,6 +19,8 @@ The Mission Analysis (MA) needs to understand the mission problem or opportunity
    2. How much improvement would you like to see from implementation?
    3. why are you not able to make that improvement right now/ what is holding the system back?
    4. what else should I know?
+2. Keeping the scope in focus
+   1. When a new requirement is requested, be sure to validate the new requirement to the scope. Is it in scope, out of scope, or out of scope but so beneficial that the scope should be evaluated again?
 
 
 # My Business Analysis
