@@ -21,6 +21,7 @@ The Mission Analysis (MA) needs to understand the mission problem or opportunity
    4. what else should I know?
 2. Keeping the scope in focus
    1. When a new requirement is requested, be sure to validate the new requirement to the scope. Is it in scope, out of scope, or out of scope but so beneficial that the scope should be evaluated again?
+   2. When the project's scope increases, the product manager will have to renegotiate the planned budget, resources, schedule, and/or staff. A change in scope can result in completed activities needing to be reworked. +
 
 
 # My Business Analysis
