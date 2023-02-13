@@ -9,9 +9,10 @@ Below are notes that I took from readings that were critical in developing an un
 The Mission Analysis (MA) needs to understand the mission problem or opportunity, analyze the solution space, and initiate the life cycle of potential solutions. MA starts with the organization's strategic goals and objectives, including the mission, and results in Business or Mission Needs and Requirements. MA may include mathematical analysis, modeling, simulation, and other analytical tools to determine the best solution that meets the stakeholder's needs. ConOps refers to the leadership's intended way of operating the organization, while OpsCon refers to the user-oriented document that describes the system characteristics from the user's viewpoint. The notions of mission analysis, ConOps, and OpsCon are based on fundamental concepts such as operational mode, scenario, and enterprise-level ConOps and system-level operational concepts. Mission Analysis is a part of enterprise strategy development, which periodically re-evaluates the strategy with respect to the mission, vision, and positioning. The MA is used to support the enterprise in fully understanding and defining its future capabilities and solutions.
 ## 29148-2018 6.2 Business or mission analysis process
 ## 29148-2018 8.2.2 BRS example outline
+Contains an example outline of a BRS.
 ## 29148-2018 9.3 Business requirements specification (BRS) content
+9.3 goes into detail about what can be found in each section of the BRS
 ## The Business Analysis Process
-## Research Information Literacy
 ## "Software Requirements" Weiger's book - Ch. 4
 ## "Software Requirements" Weiger's book - Ch. 5
 1. Questions from an Analyst
@@ -49,7 +50,8 @@ Elicitation is the heart of requirements development and the best way to make a 
 6. system interface analysis -- System interface analysis reveals functional requirements regarding the exchange of data and services between systems (IIBA 2009). These requirements could describe what data to pass to the other system, what data is received from it, and rules about that data, such as validation criteria.
 7. user interface analysis -- It’s best to interact with the existing systems directly, but if necessary you can use screenshots. If there is no existing system, you might be able to look at user interfaces of similar products. When working with packaged solutions or an existing system, UI analysis can help you identify a complete list of screens to help you discover potential features.
 8. document analysis -- The most useful documentation includes requirements specifications, business processes, lessons-learned collections, and user manuals for existing or similar applications. When replacing an existing system, past documentation can reveal functionality that might need to be retained, as well as obsolete functionality.
-
+## Research Information Literacy
+[Research](https://sites.google.com/site/profvanselow/success/research)
 
 # My Business Analysis
 Preparation I performed to create FI BRS
