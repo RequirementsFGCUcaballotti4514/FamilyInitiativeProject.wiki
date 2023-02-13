@@ -26,4 +26,5 @@ The Mission Analysis (MA) needs to understand the mission problem or opportunity
 
 # My Business Analysis
 Preparation I performed to create FI BRS
-1. I looked at the About Us page on [Family initiative website](https://www.fi-florida.org/about/) to identify their mission statement 
+1. I looked at the About Us page on [Family initiative website](https://www.fi-florida.org/about/) to identify their mission statement.
+2. After identifying the values of FI, I put together a [form](https://forms.office.com/Pages/ResponsePage.aspx?id=76Sl9_pPgEy_s8EuKIcgmXlMzjpSKBJAvPRNF3Ia6NtUNkJCWTMySkFaQktNUzMzTDFMWVBWSzM3Ry4u) to identify potential needs to help the company meet its goal.
