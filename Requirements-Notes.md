@@ -72,11 +72,25 @@ and can have the type attributes of:
 * Interface
 * Process Requirements
 * Quality Requirements
-* Usability/Quility-in-use Requirments
+* Usability/Quality-in-use Requirments
 * Human Factor Requirements
 
 # Sample Requirement Statement
-The system shall allow a parent to see past data of their child's behavior if they are authorized.
+The system shall allow a parent to see past data from 5 years back or when the client joined the company (whichever is shortest) of their child's behavior, if they are authorized.
 ## Characteristics of this individual requirement
+* Necessary - The requirement is needed to state a function of the system.
+* Appropriate - The requirement doesn't state anything about how something needs to be done, just what needs to be done.
+* Unambiguous - The requirement can only be interpreted one way.
+* complete - Capability and constraints are in place to remove ambiguity.
+* Singular - The requirement only addresses one capability for one stakeholder.
+* Feasible - the requirement should be easily implemented. 
+* Verifiable - This requirement can be black-box tested after implementation. 
+* Correct - The requirement was pulled from business elicitation.
+* conforming - conforms to the functional requirement syntax.
 ## Requirements language criteria
+The requirement is in plain natural language whilst avoiding all unbounded and ambiguous terminology.
 ## Requirements attributes
+* Id: Client-1.1.1
+* Priority: High
+* Type: Functional product requirement. the requirement does not contain any performance requirements within it
+
