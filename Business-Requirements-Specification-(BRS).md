@@ -87,10 +87,26 @@ The primarily focuses on providing services to autistic children and their famil
 The system should also interface with other processes such as fundraising, donor management, volunteer management, and administrative tasks like record-keeping, reporting, and compliance. The goal is to streamline these processes and improve their overall effectiveness, while also ensuring they align with the mission and goals of Family Initiative, Inc. By implementing an integrated system that supports these processes, the organization can better focus on providing high-quality care to autistic children and their families, and ultimately achieve its mission of improving lives.
 
 # Business operational policies and rules
+- Eligibility Criteria: All children who receive services from Family Initiative, Inc. must have a documented diagnosis of autism spectrum disorder from a licensed healthcare professional.
 
+- Treatment Plan Approval: All individualized treatment plans for children must be reviewed and approved by a licensed healthcare professional with expertise in autism treatment.
+
+- Documentation Requirements: All therapy and treatment sessions must be documented accurately and completely in the system, including session notes, progress reports, and any other required documentation.
+
+- Compliance with Regulations: All activities related to fundraising, donor management, and volunteer management must comply with applicable laws and regulations.
+
+- Confidentiality and Privacy: All personal and sensitive information about clients and stakeholders must be stored securely and accessed only by authorized personnel, in compliance with relevant privacy laws and regulations.
 
 # Business operational constraints
+- Time constraints: Certain processes, such as assessment and treatment planning, may need to be completed within a specific timeframe to ensure timely and effective care for the children. The system should have built-in mechanisms to monitor and alert stakeholders if a process is taking too long or if deadlines are approaching.
 
+- Resource constraints: As a non-profit organization, Family Initiative, Inc. Has limited resources in terms of staff, funding, and equipment. The system should be designed to maximize the use of available resources and minimize waste.
+
+- Regulatory constraints: The organization must comply with various regulations and standards related to healthcare, data privacy, and non-profit management. The system should adhere to these regulations and provide tools for monitoring and reporting compliance.
+
+- Security constraints: The system will store sensitive information about the children, families, and donors. Therefore, it should be designed with strong security measures, such as data encryption, access controls, and regular backups.
+
+- Integration constraints: The system should be able to integrate with other tools and systems used by the organization, such as accounting software, marketing tools, and fundraising platforms. This will help to ensure data consistency and reduce the need for manual data entry.
 
 # Business operational modes
 
