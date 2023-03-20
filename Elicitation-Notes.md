@@ -11,12 +11,15 @@ The following are techniques used in the elicitation process.
 
 ## Examples of Stakeholders
 General examples of stakeholders.
-- Users -
-- Customers -
-- Market analysts -
-- Regulators -
-- Software engineers -
+- Users - Stakeholders that will be using the software
+- Customers - The target market of the software
+- Market analysts - They identify the market needs and act as proxy customers
+- Regulators - Establish the domain in which the software must comply.
+- Software engineers - They are the producers of the software and must properly estimate the cost of creating the software.
 
 ## Identifying Stakeholders
 
 ## Sources
+SWEBOK
+
+ISO/IEC/IEEE 29148-2018
