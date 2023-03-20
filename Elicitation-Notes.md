@@ -18,8 +18,13 @@ General examples of stakeholders.
 - Software engineers - They are the producers of the software and must properly estimate the cost of creating the software.
 
 ## Identifying Stakeholders
+When thinking about who the stakeholders are, it is important to ask who is affected by the software you are creating. Who will be using the software? Who will have the authority over the software and the development of the software? Who has a vested interest in the software? It is important to understand that stakeholders can be organizations, individuals, or groups.
 
 ## Sources
-SWEBOK
-
-ISO/IEC/IEEE 29148-2018
+Requirements have many sources. It is essential that all potential sources be identified and evaluated, it is done to promote awareness of the various sources of software requirements and of the frameworks for managing them.
+- Goals - high-level objectives of the software. Attention needs to be on the goal when considering the value and cost. 
+- Domain knowledge - The team needs to have a solid understanding of the domain in which the application is being developed. 
+- Stakeholders - All stakeholders must be identified and valued to create successful software. 
+- Business rules - these are statements that define or constrain some aspect of the structure or the behavior of the business itself.
+- Operational environment - These are requirements that are from the environment in which the software will be executed. Think real-time content creation and performance constraints. 
+- Organizational environment - Software is often required to support a business process, the selection of which may be conditioned by the structure, culture, and internal politics of the organization. The software engineer needs to be sensitive to these since, in general, new software should not force unplanned change in the business process.
