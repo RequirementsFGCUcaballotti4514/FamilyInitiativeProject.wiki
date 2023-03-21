@@ -8,5 +8,21 @@
 - Technical and HR teams: The training and support teams will be responsible for ensuring Family Initiative, Inc. staff, and clients can effectively use the software. They will need to create training materials and provide ongoing support to ensure users can access and use the system to its full potential.
 
 ## User Characteristics
+- Family Initiative, Inc. Staff and Management: The staff and management at Family Initiative, Inc. who will be using the software may have varying levels of technical expertise, educational backgrounds, and disabilities. It is important to design the software in a way that is user-friendly, intuitive, and accessible to all users. Considerations should be made for users who may have a vision or hearing impairments, or who may require the use of assistive technologies.
+- Families and Children Receiving Services: The families and children who will be receiving services from Family Initiative, Inc. may also have varying levels of technical expertise, educational backgrounds, and disabilities. The software should be designed to be user-friendly and easy to navigate, as some users may not have experience with technology. Additionally, the software should be accessible to users with disabilities or who require the use of assistive technologies.
+- Development Teams: The IT and development teams responsible for building and maintaining the software will likely have a high level of technical expertise. The software should be designed to meet their needs for customization, scalability, and flexibility.
+- External Stakeholders: External stakeholders, such as donors, regulators, or partner organizations, may have varying levels of technical expertise, educational backgrounds, and disabilities. The software should be designed in a way that is accessible and user-friendly to all stakeholders, regardless of their technical expertise or accessibility needs.
 
 ## Elicitation Plan
+- Interviews of multiple stakeholders: Conducting interviews with multiple stakeholders is an effective way to gather feedback on their needs, preferences, and expectations for the software. Here are some example questions include:
+  - What are your goals for using the software?
+  - What features or functionalities would be most helpful for you?
+  - What challenges or pain points have you experienced in your current workflow?
+  - How do you envision the software being integrated into your current processes?
+- Prototypes: I have already used wireframes as a low-level prototype. In the future, I want to implement mockplus to create a powerful prototype to demonstrate and validate the functionality of the software with stakeholders.
+
+- User stories: User stories help you to document the features and functionalities of the software from the perspective of the user. These can be used to create a shared understanding between the development team and stakeholders about what the software should do. To gather user stories I plan to Conduct interviews or surveys with stakeholders to identify their goals and needs for the software. Use the information gathered to create personas representing different types of users.
+
+
+
+
